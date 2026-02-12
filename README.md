@@ -1,16 +1,36 @@
-## Hi there 👋
+## Hi there ,I'm Darni Sree 👋
+🎓 Computer Science Engineering (Data science) Student 
+🏫 Raghu Engineering College (2023-2027)
+💻 Aspiring Data Scientist | Python Developer  
+🎨 Interested in UI/UX Design and building user-focused applications  
 
-<!--
-**darnisurla11/darnisurla11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am passionate about solving real-world problems using technology. 
+I enjoy working on practical projects that strengthen my skills in Python, Data Structures, and Data Science. 
+I believe in continuous learning and consistently improving through hands-on experience.
 
-Here are some ideas to get you started:
+## 🚀 Technical Skills
+- Python
+- C Programming
+- Java
+- SQL
+- Data Structures & Algorithms
+- HTML & CSS
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Areas of Interest
+- Data Science
+- Problem Solving
+- UI/UX Design
+- Software Development
+
+## 📚 Currently Learning
+- Advanced Python
+- Data Analysis
+- Real-world Project Development
+
+## 🎯 Goal
+To build impactful and scalable solutions while continuously growing as a technology professional.
+
+## 📫 Connect With Me
+- LinkedIn:https://www.linkedin.com/in/surla-darni-sree-bb0690364
+
