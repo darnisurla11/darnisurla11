@@ -2,7 +2,6 @@
 🎓 Computer Science Engineering (Data science) Student 
 🏫 Raghu Engineering College (2023-2027)
 💻 Aspiring Data Scientist | Python Developer  
-🎨 Interested in UI/UX Design and building user-focused applications  
 
 I am passionate about solving real-world problems using technology. 
 I enjoy working on practical projects that strengthen my skills in Python, Data Structures, and Data Science. 
@@ -33,4 +32,4 @@ To build impactful and scalable solutions while continuously growing as a techno
 
 ## 📫 Connect With Me
 - LinkedIn:https://www.linkedin.com/in/surla-darni-sree-bb0690364
-
+- Github : https://github.com/darnisurla11
